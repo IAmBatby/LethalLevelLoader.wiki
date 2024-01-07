@@ -1,6 +1,9 @@
 
 ### Loading Your Custom Level (Manually via BepInEx Plugin)
 
+***
+
+
 To manually register your Custom Dungeon with LethalLevelLoader, You need to do the following;
 
 **Note: The following steps must be executed before `GameNetworkManager.Awake()` in order for relevant dungeon prefabs to be registered for network syncing.**
@@ -15,6 +18,9 @@ To manually register your Custom Dungeon with LethalLevelLoader, You need to do 
 
 ### Loading Your Custom Level (Automatically via AssetBundles)
 
+***
+
+
 1. Add the `LevelLevelLoader.dll` to your Unity Project.
 
 2. Create a new `ExtendedLevel : ScriptableObject` and fill in the provided values with your relevant content.
@@ -26,6 +32,9 @@ To manually register your Custom Dungeon with LethalLevelLoader, You need to do 
 5. Move the AssetBundle to anywhere inside the `/LethalCompany/BepInEx/plugins/` folder.
 
 ### Loading Your Custom Dungeon (Manually via BepInEx Plugin)
+
+***
+
 
 **Note: The following steps must be executed before `GameNetworkManager.Awake()` in order for relevant dungeon prefabs to be registered for network syncing.**
 
@@ -57,5 +66,8 @@ myExtendedDungeonPreferences.levelTagsList.Add(new StringWithRarity("Tundra", 20
 DungeonFlow_Patch.CreateExtendedDungeonFlow(myAssetBundle, 25, "MyModName", myExtendedDungeonPreferences, myFirstTimeDungeonAudio);
 ```
 ### Loading Your Custom Dungeon (Automatically via AssetBundles)
+
+***
+
 
 As of 1.0.0 this feature is not currently implemented.
