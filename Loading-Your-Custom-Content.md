@@ -46,6 +46,8 @@ To manually register your Custom Dungeon with LethalLevelLoader, You need to do 
 
 3. Create a new `ExtendedDungeonPreferences : ScriptableObject` instance for your Custom Dungeon.
 
+> _(You can also create your own ExtendedDungeonPreferences in your Unity Project for easier tweaking and provide it here instead)_
+
 4. Use `DungeonFlow_Patch.CreateExtendedDungeonFlow(dungeonFlow, defaultRarity, sourceName, extendedDungeonPreferences, firstTimeDungeonAudio)`
 with your provided assets.
 
