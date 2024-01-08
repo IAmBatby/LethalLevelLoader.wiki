@@ -42,7 +42,7 @@ Mathf.Lerp(3, 4, 0.5f);
 
 * A string comparison between the names provided in the list and the currentLevel's `ExtendedLevel.levelTags`
 
-* _Vanilla Level's have been assigned relevant tags, See at the bottom of this page._
+* Level Tags assigned by default can be seen [here](https://github.com/IAmBatby/LethalLevelLoader/wiki/Cross%E2%80%90Mod-Compatability#vanilla-level-tags) 
 
 ***
 
