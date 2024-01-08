@@ -58,14 +58,15 @@ AssetBundle myAssetBundle;
 DungeonFlow myDungeonFlow = myAssetBundle.LoadAsset<DungeonFlow>("MyDungeonFlow.asset");
 AudioClip myFirstTimeDungeonAudio = myAssetBundle.LoadAsset<AudioClip>("MyDungeonAudio.asset");
 
-AssetBundleLoader.RegisterDungeonContent(myDungeonFlow);
+ExtendedDungeonFlow myExtendedDungeonFlow = ScriptableObject.CreateInstance<ExtendedDungeonFlow>();
 
-ExtendedDungeonPreferences myExtendedDungeonPreferences = ScriptableObject.CreateInstance<ExtendedDungeonPreferences>();
+myExtendedDungeonFlow.dungeonFlow = myDungeonFlow;
+myExtendedDungeonFlow.dungeonFirstTimeAudio = myFirstTimeDungeonAudio;
 
-myExtendedDungeonPreferences.levelTagsList.Add(new StringWithRarity("Canyon", 150));
-myExtendedDungeonPreferences.levelTagsList.Add(new StringWithRarity("Tundra", 20));
+myExtendedDungeonFlow.dynamicLevelTagsList.Add(new StringWithRarity("Canyon", 150));
+myExtendedDungeonFlow.dynamicLevelTagsList.Add(new StringWithRarity("Tundra", 20));
 
-DungeonFlow_Patch.CreateExtendedDungeonFlow(myAssetBundle, 25, "MyModName", myExtendedDungeonPreferences, myFirstTimeDungeonAudio);
+AssetBundleLoader.RegisterExtendedDungeonFlow(myExtendedDungeonFlow);
 ```
 ### Loading Your Custom Dungeon (Automatically via AssetBundles)
 
