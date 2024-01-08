@@ -2,9 +2,9 @@
 
 ### Overriding SelectableLevel Dungeon Size Multiplier
 
-`int dungeonSizeMin;`
+`float dungeonSizeMin;`
 
-`int dungeonSizeMax;`
+`float dungeonSizeMax;`
 
 `float dungeonSizeLerpPercentage`
 
