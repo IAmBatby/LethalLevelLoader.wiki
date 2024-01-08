@@ -62,13 +62,3 @@ Mathf.Lerp(3, 4, 0.5f);
 * A string.Contains check between the names provided in the list and the currentLevel's `PlanetName`
 
 ***
-
-## Deprecated
-
-
-_bool enableInjectionViaLevelCost_
-
-_public int levelCostMin_
-
-_int levelCostMax_
-
