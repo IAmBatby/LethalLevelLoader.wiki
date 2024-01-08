@@ -2,27 +2,27 @@
 
 ### Overriding SelectableLevel Dungeon Size Multiplier
 
-`int sizeMultiplierMin;`
+`int dungeonSizeMin;`
 
-`int sizeMultiplierMax;`
+`int dungeonSizeMax;`
 
-`float sizeMultiplierClampPercentage`
+`float dungeonSizeLerpPercentage`
 
-If the currentLevel `factorySizeMultiplier` is below the `sizeMultiplierMin` or above the `sizeMultiplierMaz` values, the following line will be applied
+If the currentLevel `factorySizeMultiplier` is below the `dungeonSizeMin` or above the `dungeonSizeMax` values, the following line will be applied
 
 ```
-SizeMutiplier = Mathf.Lerp(sizeMultiplierMax, currentLevel.factorySizeMultiplier, sizeMultiplierClampPercentage);
+SizeMutiplier = Mathf.Lerp(dungeonSizeMax, currentLevel.factorySizeMultiplier, dungeonSizeLerpPercentage);
 
 //Examples
 
 Mathf.Lerp(3, 4, 0f);
-//Dungeon Size Is Clamped To 3 (SizeMultiplierMax).
+//Dungeon Size Is Clamped To 3 (dungeonSizeMax).
 
 Mathf.Lerp(3, 4, 1f);
 //Dungeon Size Is Clamped To 4 (Unaltered).
 
 Mathf.Lerp(3, 4, 0.5f);
-//Dungeon Size Is Clamped To 3.5 (In-Between Of SizeMultiplierMax And The Provided Dungeon Size)
+//Dungeon Size Is Clamped To 3.5 (In-Between Of dungeonSizeMax And The Provided Dungeon Size)
 
 ```
 
@@ -38,7 +38,7 @@ Mathf.Lerp(3, 4, 0.5f);
 
 ### Dynamically Injecting DungeonFlow's Into SelectableLevel via Level Tags
 
-`List<(String,Int)> levelTagsList`
+`List<(String,Int)> dynamicLevelTagsList`
 
 * A string comparison between the names provided in the list and the currentLevel's `ExtendedLevel.levelTags`
 
@@ -48,16 +48,16 @@ Mathf.Lerp(3, 4, 0.5f);
 
 ### Dynamically Injecting DungeonFlow's Into SelectableLevel via Level SourceName
 
-* A string comparison between the names provided in the list and the currentLevel's `ExtendedLevel.sourceName`
+* A string comparison between the names provided in the list and the currentLevel's `ExtendedLevel.contentSourceName`
 * _Vanilla Level's will have this as "Lethal Company"_
 
-`List<(String,Int)> manualLevelSourceReferenceList`
+`List<(String,Int)> manualContentSourceNameReferenceList`
 
 ***
 
 ### Dynamically Injecting DungeonFlow's Into SelectableLevel via Level PlanetName
 
-`List<(String,Int)> manualLevelNameReferenceList`
+`List<(String,Int)> manualPlanetNameReferenceList`
 
 * A string.Contains check between the names provided in the list and the currentLevel's `PlanetName`
 
