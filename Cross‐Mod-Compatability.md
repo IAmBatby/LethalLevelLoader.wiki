@@ -62,3 +62,23 @@ Mathf.Lerp(3, 4, 0.5f);
 * A string.Contains check between the names provided in the list and the currentLevel's `PlanetName`
 
 ***
+
+### Vanilla Level Tags
+
+**01. Experimentation:** *"Vanilla", "Wasteland"*
+
+**02. Assurance:** *"Vanilla", "Desert", "Canyon"*
+
+**03. Vow:** *"Vanilla", "Wasteland"*
+
+**04. Gordion:** *"Vanilla", "Company", "Quota"*
+
+**05. Offense:** *"Vanilla", "Desert", "Canyon"*
+
+**06. March:** *"Vanilla", "Forest", "Valley"*
+
+**06. Rend:** *"Vanilla, "Snow", "Ice", "Tundra"*
+
+**07. Dine:** *"Vanilla, "Snow", "Ice", "Tundra"*
+
+**08. Titan:** *"Vanilla, "Snow", "Ice", "Tundra"*
