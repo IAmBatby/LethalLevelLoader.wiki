@@ -52,17 +52,26 @@ with your provided assets.
 Example
 
 ```cs
+
+// Step 1.
+
 AssetBundle myAssetBundle;
 DungeonFlow myDungeonFlow = myAssetBundle.LoadAsset<DungeonFlow>("MyDungeonFlow.asset");
 AudioClip myFirstTimeDungeonAudio = myAssetBundle.LoadAsset<AudioClip>("MyDungeonAudio.asset");
 
+//Step 2.
+
 ExtendedDungeonFlow myExtendedDungeonFlow = ScriptableObject.CreateInstance<ExtendedDungeonFlow>();
+
+//Step 3.
 
 myExtendedDungeonFlow.dungeonFlow = myDungeonFlow;
 myExtendedDungeonFlow.dungeonFirstTimeAudio = myFirstTimeDungeonAudio;
 
 myExtendedDungeonFlow.dynamicLevelTagsList.Add(new StringWithRarity("Canyon", 150));
 myExtendedDungeonFlow.dynamicLevelTagsList.Add(new StringWithRarity("Tundra", 20));
+
+//Step 4.
 
 AssetBundleLoader.RegisterExtendedDungeonFlow(myExtendedDungeonFlow);
 ```
