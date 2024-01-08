@@ -36,7 +36,7 @@ To manually register your Custom Dungeon with LethalLevelLoader, You need to do 
 ***
 
 
-**Note: The following steps must be executed before `GameNetworkManager.Awake()` in order for relevant dungeon prefabs to be registered for network syncing.**
+**Note: The following steps must be executed before `GameNetworkManager.Start()` in order for relevant dungeon prefabs to be registered for network syncing.**
 
 To manually register your Custom Dungeon with LethalLevelLoader, You need to do the following;
 
