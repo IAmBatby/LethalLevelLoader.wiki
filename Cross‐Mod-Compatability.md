@@ -82,3 +82,9 @@ Mathf.Lerp(3, 4, 0.5f);
 **07. Dine:** *"Vanilla, "Snow", "Ice", "Tundra"*
 
 **08. Titan:** *"Vanilla, "Snow", "Ice", "Tundra"*
+
+***
+
+### Custom Level Tags
+
+**##. All:** *"Custom*
