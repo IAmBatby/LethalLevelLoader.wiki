@@ -87,4 +87,4 @@ Mathf.Lerp(3, 4, 0.5f);
 
 ### Custom Level Tags
 
-**##. All:** *"Custom*
+**##. All:** *"Custom"*
