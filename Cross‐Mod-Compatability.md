@@ -69,7 +69,7 @@ Mathf.Lerp(3, 4, 0.5f);
 
 **02. Assurance:** *"Vanilla", "Desert", "Canyon"*
 
-**03. Vow:** *"Vanilla", "Wasteland"*
+**03. Vow:** *"Vanilla", "Forest", "Valley"*
 
 **04. Gordion:** *"Vanilla", "Company", "Quota"*
 
