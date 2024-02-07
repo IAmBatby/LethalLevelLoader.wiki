@@ -73,7 +73,7 @@ myExtendedDungeonFlow.dynamicLevelTagsList.Add(new StringWithRarity("Tundra", 20
 
 //Step 4.
 
-AssetBundleLoader.RegisterExtendedDungeonFlow(myExtendedDungeonFlow);
+PatchedContent.RegisterExtendedDungeonFlow(myExtendedDungeonFlow);
 ```
 ### Loading Your Custom Dungeon (Automatically via AssetBundles)
 
