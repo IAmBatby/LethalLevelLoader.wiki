@@ -40,3 +40,5 @@ Please note this Wiki is very unfinished and will be updated in the following we
 --
 
 * **[Lethal Level Loader Order Of Execution](https://github.com/IAmBatby/LethalLevelLoader/wiki/Lethal-Level-Loader-Order-Of-Execution)**
+
+* **[Dev Logs](https://github.com/IAmBatby/LethalLevelLoader/wiki/Dev-Logs)**
