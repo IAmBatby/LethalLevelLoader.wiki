@@ -22,6 +22,8 @@ Please note this Wiki is very unfinished and will be updated in the following we
 
 * **[What Lethal Level Loader Expects In Your Custom Level](https://github.com/IAmBatby/LethalLevelLoader/wiki/What-LethalLevelLoader-Expects-In-Your-Custom-Level)**
 
+* **Lethal Company Components Guides**
+
 **Custom DungeonFlow's (Dungeons)**
 --
 
