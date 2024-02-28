@@ -16,6 +16,8 @@ Please note this Wiki is very unfinished and will be updated in the following we
 
 * **[Creating A Custom Level](https://github.com/IAmBatby/LethalLevelLoader/wiki/Creating-A-Custom-Level)**
 
+* **An Introduction To How Vanilla Lethal Company Levels Work**
+
 * **[What Lethal Company Expects In Your Custom Level](https://github.com/IAmBatby/LethalLevelLoader/wiki/What-Lethal-Company-Expects-In-Your-Custom-Level)**
 
 * **[What Lethal Level Loader Expects In Your Custom Level](https://github.com/IAmBatby/LethalLevelLoader/wiki/What-LethalLevelLoader-Expects-In-Your-Custom-Level)**
